@@ -1,3 +1,11 @@
+**NOTE:** This project is a stub for future work, and the description below gathers some ideas. The Add-In Manager has not been implemented yet. If you want to work on this project, please get in touch with me at govert@icon.co.za
+
+-Govert
+
+***
+
+
+
 The **Excel-DNA Add-In Manager** makes it ease to distribute, install and update Excel add-ins.
 
 * The Add-In Manager client add-in provides the ability to locate and load add-ins into Excel.
